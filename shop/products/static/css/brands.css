@@ -1,0 +1,42 @@
+.brands-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.brands-table th, .brands-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+}
+
+.brands-table tr:hover {
+    background-color: #f5f5f5;
+}
+
+.brand-img {
+    width: 80px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.brand-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 600px;
+}
+
+.brand-detail-img {
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 18px;
+}
